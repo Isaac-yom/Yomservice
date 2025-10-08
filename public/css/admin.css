@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600&display=swap');
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+h1 {
+    margin-top: 40px;
+    color: white;
+    font-size: 27px;
+}
+
+table {
+    font-size: 17px;
+}
+
+.table th {
+    font-family: "Syne", sans-serif;
+    font-size: 18px;
+}
+
+/* STYLE POUR LE FICHIER DEMANDE_CONFIRMATION.BLADE.PHP */
+
+.confirmation-content {
+    max-width: 850px;
+    margin: auto;
+    color: white;
+    position: relative;
+    top: 277px;
+}
+
+.confirmation-content h3 {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.confirmation-content p {
+    font-size: 21px;
+    font-family: "Gentium Plus", serif;
+}
+
+.btn-confirmation {
+    position: relative;
+    top: 15px;
+}
+
+.btn-confirmation a {
+    color: blue;
+    background-color: white;
+    cursor: pointer;
+    padding: 10px 20px;
+    font-size: 18px;
+    text-decoration: none;
+    font-family: "Syne", sans-serif;
+    border-radius: 4px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+    font-weight: 600;
+}   
+
+.btn-confirmation a:hover {
+    color: white;
+    background-color: blue;
+}
+
+
+/* RESPONSIVITE POUR LE FICHIER DEMANDE_CONFIRMATION.BLADE.PHP */
+
+@media (max-width: 768px){
+    .confirmation-content {
+        max-width: 850px;
+        margin: auto;
+        color: white;
+        position: relative;
+        top: 200px;
+    }
+
+    .confirmation-content p {
+        font-size: 18px;
+        font-family: "Gentium Plus", serif;
+    }
+}   
+
+
+/* Style pour le sidebar de la partie administration */
+
+.sidebar {
+    background-color: #343a40;
+    color: white;
+    height: 100vh;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 17px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 250px;
+    z-index: 1000;
+}
+
+.main-content {
+    margin-left: 250px;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+}
+
+@media(max-width: 992px){
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding-top: 20px;
+    }
+}
+
+
+
+
+.sidebar a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    padding: 15px 20px;
+    margin-left: 12px;
+}
+
+.sidebar a:hover, .sidebar a.active {
+    background-color: #495057;
+    border-left: 4px solid #0d6efd;
+}
+
+.logo {
+    width: 100px;
+    margin-top: 23px;
+    margin-bottom: 18px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.sidebar i {
+    margin-right: 7px;
+    color: white;
+    font-size: 14px;
+}
+
+
+.navbar-nav {
+    font-style: italic;
+}
+
+
+/* Style pour le form d'ajout de bien */
+
+.form-admin {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 7px;
+    padding: 38px;
+    box-shadow: 0 1px 6px cyan;
+    font-family: "Syne", sans-serif;
+}
+
+.form-admin label {
+    font-weight: bold;
+}
+
+/* Scrollbar */
+
+body::-webkit-scrollbar {
+    width: .6rem;
+}
+
+body::-webkit-scrollbar-thumb {
+    background-color: blue;
+}
+
+/* Style pour le button btn-close pour la liste des biens */
+
+.btn-close {
+    background-color: white;
+    filter: invert(1);
+}
+
+/* Style pour le form d'ajout de categorie */
+
+.category-form {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 38px;
+    border-radius: 10px;
+}
+
+.category-form label {
+    font-weight: bold;
+}
+
+
+.form-admin input{
+    font-family: "Syne", sans-serif;
+}
