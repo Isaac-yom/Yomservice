@@ -1163,6 +1163,27 @@ footer {
         text-shadow: 0 1px 1px black;
     }
 
+    .hero-content{
+        position: relative;
+        top: 13%;
+        text-align: center;
+    }
+    
+    .hero-content p{
+        font-size: 20px;
+        margin-top: 19px;
+        margin-bottom: 30px;
+        font-family: "Gentium Plus", sans-serif;
+        padding: 0 5%;
+    }
+}
+
+@media (max-width: 804px) {
+    .hero-content h2{
+        font-size: 36px;
+        padding: 0 5%;
+        text-shadow: 0 1px 1px black;
+    }
 
     .hero-content{
         position: relative;
@@ -1179,13 +1200,42 @@ footer {
     }
 }
 
+@media (max-width: 1285px) {
+    .hero-content h2{
+        font-size: 36px;
+        padding: 0 8%;
+        text-shadow: 0 1px 1px black;
+    }
+
+    .hero-content{
+        position: relative;
+        top: 13%;
+        text-align: center;
+    }
+    
+    .hero-content p{
+        font-size: 20px;
+        margin-top: 19px;
+        margin-bottom: 30px;
+        font-family: "Gentium Plus", sans-serif;
+        padding: 0 5%;
+    }
+}
+
+
+@media (max-width: 1115px) {
+    .hero-content p{
+        margin-bottom: 4rem;
+    }
+}
+
 @media(max-width: 768px){
     .hero-content p{
-        margin-bottom: 100px;
+        margin-bottom: 50px;
     }
     
     .hero {
-        height: 127vh;
+        height: 117vh;
     }
 }
 
