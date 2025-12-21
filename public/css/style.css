@@ -1357,7 +1357,7 @@ footer {
 @media (max-width: 768px) {
     .property-item {
         flex: 0 0 70%; 
-        min-width: 50%;
+        min-width: 98%;
     }  
 
 
@@ -1381,7 +1381,7 @@ footer {
 
 @media (max-width: 768px) {
     .property-carousel-wrapper {
-        padding: 0 15px; 
+        padding: 0 28px; 
     }
 }
 
